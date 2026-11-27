@@ -1,0 +1,6 @@
+date,note,chat_model,hit@1,hit@3,MRR,idk_unanswerable,idk_answerable,correct_answerable,overall_correct
+2026-11-27,"baseline: original prompt, LLM judge",qwen3:4b-instruct,0.9,1.0,0.95,1.0,0.025,0.9,0.915
+2026-11-27,,qwen3:4b-instruct,0.9,1.0,0.95,1.0,0.025,0.9,0.915
+2026-11-27,prompt: answer in one short sentence,qwen3:4b-instruct,0.9,1.0,0.95,1.0,0.0,0.95,0.957
+2026-11-27,prompt: + copy numbers exactly,qwen3:4b-instruct,0.9,1.0,0.95,1.0,0.0,0.975,0.979
+2026-11-27,,qwen3:4b-instruct,0.9,1.0,0.95,1.0,0.0,0.975,0.979

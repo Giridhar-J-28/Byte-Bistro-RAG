@@ -31,3 +31,12 @@ env/
 
 # Logs
 *.log
+
+# Local assistant notes
+CLAUDE.md
+
+# Saved eval output (results.csv is kept)
+results_*.txt
+
+# Local assistant settings
+.claude/

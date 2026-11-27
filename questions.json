@@ -1,0 +1,59 @@
+[
+  {"question": "Where is Byte Bistro located?", "chunk_id": 1, "answer": "Austin, Texas"},
+  {"question": "Who founded Byte Bistro?", "chunk_id": 1, "answer": "Maria Okafor"},
+  {"question": "What year did the cafe open?", "chunk_id": 1, "answer": "2021"},
+  {"question": "What kind of business is Byte Bistro?", "chunk_id": 1, "answer": "A small coffee shop and coworking cafe"},
+
+  {"question": "What are the weekday opening hours?", "chunk_id": 2, "answer": "7am to 9pm, Monday to Friday"},
+  {"question": "What time does the cafe close on Sunday?", "chunk_id": 2, "answer": "6pm"},
+  {"question": "Is the cafe open on Christmas Day?", "chunk_id": 2, "answer": "No, it is closed on Christmas Day"},
+  {"question": "Which holidays is the cafe closed?", "chunk_id": 2, "answer": "Thanksgiving and Christmas Day"},
+
+  {"question": "Do employees get free drinks?", "chunk_id": 3, "answer": "Yes, one free drink per shift"},
+  {"question": "How much of a discount do staff get on food?", "chunk_id": 3, "answer": "40%"},
+  {"question": "Can I use my employee discount on a bag of coffee beans?", "chunk_id": 3, "answer": "No, discounts do not apply to retail coffee beans"},
+  {"question": "What perks do I get for working a shift?", "chunk_id": 3, "answer": "One free drink per shift and a 40% discount on food"},
+
+  {"question": "What is the Wi-Fi network called?", "chunk_id": 4, "answer": "ByteGuest"},
+  {"question": "How often does the Wi-Fi password change?", "chunk_id": 4, "answer": "Every Monday"},
+  {"question": "Where can I find the current internet password?", "chunk_id": 4, "answer": "On the whiteboard behind the espresso machine"},
+  {"question": "A customer is asking how to get online. What should I tell them?", "chunk_id": 4, "answer": "Connect to ByteGuest; the password is on the whiteboard behind the espresso machine"},
+
+  {"question": "How do I swap a shift with a coworker?", "chunk_id": 5, "answer": "Post it in the #shifts Slack channel at least 48 hours before the shift; a manager must approve it"},
+  {"question": "How much notice is needed for a shift swap?", "chunk_id": 5, "answer": "At least 48 hours"},
+  {"question": "Where should shift trades be posted?", "chunk_id": 5, "answer": "The #shifts Slack channel"},
+  {"question": "How does a manager approve a shift swap?", "chunk_id": 5, "answer": "With a thumbs up emoji"},
+
+  {"question": "What should I do if the espresso machine breaks?", "chunk_id": 6, "answer": "Don't fix it yourself; call Hank's Espresso Repair at 512-555-0199"},
+  {"question": "What is the phone number for the repair company?", "chunk_id": 6, "answer": "512-555-0199"},
+  {"question": "Who repairs our coffee machine?", "chunk_id": 6, "answer": "Hank's Espresso Repair"},
+  {"question": "How long does it usually take for the repair person to show up?", "chunk_id": 6, "answer": "Usually within two hours"},
+
+  {"question": "How is paid time off earned?", "chunk_id": 7, "answer": "1 hour of PTO for every 25 hours worked"},
+  {"question": "How many hours do I need to work to earn one hour of vacation?", "chunk_id": 7, "answer": "25 hours"},
+  {"question": "Who do I send my PTO request to?", "chunk_id": 7, "answer": "The shift manager"},
+  {"question": "How far ahead do I have to ask for time off?", "chunk_id": 7, "answer": "At least two weeks in advance"},
+
+  {"question": "What is the signature drink?", "chunk_id": 8, "answer": "The Stack Overflow Latte"},
+  {"question": "What's in the Stack Overflow Latte?", "chunk_id": 8, "answer": "A double shot of espresso, oat milk, maple syrup, and a pinch of sea salt"},
+  {"question": "How much does the signature latte cost?", "chunk_id": 8, "answer": "$6.50"},
+  {"question": "What kind of milk goes in the house special drink?", "chunk_id": 8, "answer": "Oat milk"},
+
+  {"question": "Are dogs allowed inside the cafe?", "chunk_id": 9, "answer": "No, only on the patio, except for service animals"},
+  {"question": "Can a customer bring their puppy to the patio?", "chunk_id": 9, "answer": "Yes, dogs are welcome on the patio"},
+  {"question": "Are service animals allowed indoors?", "chunk_id": 9, "answer": "Yes"},
+  {"question": "Where should the water bowl for pets be kept?", "chunk_id": 9, "answer": "By the patio door, at all times"},
+
+  {"question": "What tasks does the closing shift have to do?", "chunk_id": 10, "answer": "Count the register, wipe down every table, empty the grinder, and lock the back door"},
+  {"question": "What is the alarm code?", "chunk_id": 10, "answer": "4417"},
+  {"question": "Who is responsible for setting the alarm?", "chunk_id": 10, "answer": "The last person out"},
+  {"question": "Which door needs to be locked at the end of the night?", "chunk_id": 10, "answer": "The back door"},
+
+  {"question": "What is the employee dress code?", "chunk_id": null, "answer": "IDK"},
+  {"question": "How much do baristas get paid per hour?", "chunk_id": null, "answer": "IDK"},
+  {"question": "How much does a regular cappuccino cost?", "chunk_id": null, "answer": "IDK"},
+  {"question": "How many sick days do employees get?", "chunk_id": null, "answer": "IDK"},
+  {"question": "Are cats allowed on the patio?", "chunk_id": null, "answer": "IDK"},
+  {"question": "Who is the current shift manager?", "chunk_id": null, "answer": "IDK"},
+  {"question": "Does Byte Bistro have a second location?", "chunk_id": null, "answer": "IDK"}
+]
